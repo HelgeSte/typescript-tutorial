@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="demo"></div>
+    <script>
+        const multiply = (a, b) => a * b;
+        let result = multiply(4, 5);
+        document.getElementById("demo").innerHTML = "The product is " + result;
+        
+        const return_something = (a, b, c) => `The result of ${a} + ${b} + ${c} = ${a + b + c}`;
+        console.log(return_something(2, 3, 6));
+
+        // const multfunc = function(a, b) { return a * b}; // function expression
+        const multfunc = (a, b) => a * b;
+        let returned_result = multfunc(5, 6);
+        console.log(returned_result);
+
+        // const hi=function(){ return "Hi World"};console.log(hi());
+        const hello = () => { return "Hello World!"}
+        console.log(hello());
+
+        const powerof = (x) => x * x;
+        console.log(powerof(5));
+    </script>   
+</body>
+</html>

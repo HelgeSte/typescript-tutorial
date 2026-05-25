@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="demo"></div>
+    <div id="demo2"></div>
+    <script>
+        const person = {
+            firstName: "John", 
+            lastName: "Doe",
+            age: 50,
+            getAge: function() {
+                return this.age + " years"
+            },
+            fullName: function() {
+                return this.firstName + " " + this["lastNmae"];
+            }
+        };
+        document.getElementById("demo").innerHTML = 
+            person.firstName + "  " + person["lastName"]
+        document.getElementById("demo2").innerHTML = 
+            person.fullName() + " is " + person.getAge() + " old";
+    </script>
+</body>
+</html>
