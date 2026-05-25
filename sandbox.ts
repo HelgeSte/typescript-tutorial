@@ -1,30 +1,35 @@
-let char:string = 'mario';
-let age:number = 30;
-let isBlackBelt:boolean = false;
+// explicit types
+let character: string;
+let age: number;
+let isLoggedIn: boolean
 
-// character = 20
-char = 'luigi';
+// arrays
+age = 30;
+isLoggedIn = true;
 
-//isblackBelt = 'yes'; // error | type save
-isBlackBelt = true;
+let ninjas: string[] = []; // add = [] to initialize the array, to make it possible to use push
+ninjas.push('shaun');
 
-const circ = (diameter:number) => {
-    return diameter * Math.PI;
+// union types
+let mixed: (string|number)[] = []; // using union, to  allow strings and nubmers
+mixed.push('hello');
+mixed.push(20); 
+console.log(mixed);
+
+let uid: string|number; // don't need parantheses on non-arrays
+uid = '123';
+uid = 123;
+
+// objects
+let ninjaOne: object;
+ninjaOne = {name: 'yoshi', age: 30};
+//ninjaOne = [] // allowed, array is an type of object
+//let ninjaTwo: {}    // declare object
+
+let ninjaTwo: {
+    name: string,
+    age: number,
+    beltColour: string
 }
 
-let mixed = ['ken', 4, 'chun-li', 8, 9] // eller let mixed:(string|number)[] = [...]
-
-mixed.push('ryo');
-mixed.push(10);
-mixed[0] = 3;
-
-// object
-let ninja = {
-    name: 'mario',
-    belt: 'black',
-    age: 30
-};
-
-ninja.age = 40;
-ninja.name = 'ryu';
-ninja = {age: 40, name: '30', belt: 'blue'}; // cannot add extra or leave out properties
+ninjaTwo = {name: 'mario', age: 30, beltColour: 'red'};

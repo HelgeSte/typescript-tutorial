@@ -1,20 +1,16 @@
 "use strict";
-let char = 'mario';
-let age = 30;
-let isBlackBelt = false;
-// character = 20
-char = 'luigi';
-//isblackBelt = 'yes'; // error | type save
-isBlackBelt = true;
-const circ = (diameter) => {
-    return diameter * Math.PI;
-};
-let names = ['luigi', 'mario', 'yoshi'];
-names[3] = "peach";
-names.push('toad');
-console.log(circ(10));
-names.forEach(name => {
-    console.log(name);
-});
-let numbers = [10, 20, 30, 40];
-numbers.forEach(n => console.log(n));
+// explicit types
+let character;
+let age;
+let isLoggedIn;
+// arrays
+age = 30;
+isLoggedIn = true;
+// union types
+let ninjas = []; // add = [] to initialize the array, to make it possible to use push
+ninjas.push('shaun');
+// objects
+let mixed = []; // using union, to  allow strings and nubmers
+mixed.push('hello');
+mixed.push(20);
+console.log(mixed);
